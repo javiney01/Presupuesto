@@ -1,0 +1,133 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #f6d365, #fda085);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 950px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    background-color: #4CAF50;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.totals {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.total-item {
+    text-align: center;
+    padding: 10px 20px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+}
+
+.ingreso { background-color: #4CAF50; }
+.egreso { background-color: #f44336; }
+.balance { background-color: #2196F3; }
+
+/* Balance colores dinámicos */
+.balance-positivo { background-color: #4CAF50 !important; }
+.balance-negativo { background-color: #f44336 !important; }
+.balance-cero { background-color: #9E9E9E !important; }
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+form label {
+    grid-column: span 2;
+    font-weight: bold;
+}
+
+form input, form select {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    grid-column: span 2;
+    padding: 10px;
+    background-color: #ff7e5f;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #feb47b;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #ff7e5f;
+    color: white;
+}
+
+tr.ingreso { background-color: #e8f5e9; }
+tr.egreso { background-color: #ffebee; }
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+#exportBtn {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#exportBtn:hover {
+    background-color: #45a049;
+}
+
+/* Table scroll horizontal en móvil */
+table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+/* Inputs y botones más grandes para tocar */
+input, select, button {
+    font-size: 16px;
+}
